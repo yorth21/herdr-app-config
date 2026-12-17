@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#0e1013"/>
+
+  <!-- sidebar, 268 px at 2404 wide -->
+  <rect x="0" y="0" width="40" height="220" fill="#0e1013"/>
+  <!-- top row: search pill, then the fold button -->
+  <rect x="4" y="4" width="22" height="5" rx="2" fill="#1a1d21"/>
+  <rect x="27" y="4" width="5" height="5" rx="1.5" fill="#1a1d21"/>
+  <rect x="35" y="4" width="3" height="5" rx="1.5" fill="#1a1d21"/>
+  <!-- Spaces heading with its + -->
+  <text x="4" y="17" font-family="sans-serif" font-size="4.5" fill="#a9a9b3">Spaces</text>
+  <text x="33" y="17" font-family="sans-serif" font-size="6" fill="#a9a9b3">+</text>
+  <!-- this computer, one open space, a machine group with its + -->
+  <circle cx="5" cy="23" r="1.4" fill="#7dd3fc"/>
+  <rect x="8" y="21.5" width="16" height="3" rx="1.5" fill="#3d4147"/>
+  <rect x="3" y="27" width="34" height="7" rx="2" fill="#1a1d21"/>
+  <circle cx="7" cy="30.5" r="1.4" fill="#3fae6a"/>
+  <rect x="11" y="29.5" width="12" height="2.5" rx="1.2" fill="#c8c8d0"/>
+  <rect x="28" y="28.5" width="3" height="4" rx="1" fill="#4e5058"/>
+  <circle cx="5" cy="45" r="1.4" fill="#4e5058"/>
+  <rect x="8" y="43.5" width="10" height="2.5" rx="1.2" fill="#6d6f78"/>
+  <text x="24" y="44" font-family="sans-serif" font-size="4" fill="#e3814f">!</text>
+  <text x="4" y="51" font-family="sans-serif" font-size="3.6" fill="#6d6f78">New space there</text>
+  <text x="4" y="57" font-family="sans-serif" font-size="3.6" fill="#6d6f78">New space there</text>
+  <!-- Agents heading with its count -->
+  <rect x="3" y="185" width="34" height="0.5" fill="#1a1d21"/>
+  <text x="4" y="192" font-family="sans-serif" font-size="4.5" fill="#6d6f78">Agents</text>
+  <text x="36" y="192" font-family="sans-serif" font-size="4" fill="#6d6f78">3</text>
+  <circle cx="5" cy="199" r="1.3" fill="none" stroke="#80848e" stroke-width="0.5"/>
+  <rect x="9" y="197.5" width="14" height="3" rx="1.5" fill="#4e5058"/>
+  <!-- footer: machine menu and Settings -->
+  <rect x="0" y="208" width="40" height="0.5" fill="#1a1d21"/>
+  <rect x="3" y="211" width="10" height="2.5" rx="1.2" fill="#6d6f78"/>
+  <rect x="15" y="211" width="12" height="2.5" rx="1.2" fill="#6d6f78"/>
+  <circle cx="35" cy="212" r="2" fill="#1a1d21"/>
+
+  <!-- tab bar, 46 px -->
+  <rect x="40" y="0" width="320" height="7" fill="#0e1013"/>
+  <rect x="44" y="2" width="18" height="3.5" rx="1.5" fill="#1a1d21"/>
+  <rect x="46" y="3" width="2" height="1.5" rx="0.5" fill="#80848e"/>
+  <rect x="50" y="3" width="8" height="1.5" rx="0.7" fill="#c8c8d0"/>
+  <text x="64" y="5" font-family="sans-serif" font-size="3.5" fill="#6d6f78">zsh</text>
+  <text x="72" y="5" font-family="sans-serif" font-size="3.5" fill="#a9a9b3">+</text>
+  <rect x="300" y="2.5" width="10" height="2" rx="1" fill="#6d6f78"/>
+  <rect x="318" y="2.5" width="14" height="2" rx="1" fill="#6d6f78"/>
+
+  <!-- the shown tab's terminal, 32 px pane header -->
+  <rect x="40" y="7" width="320" height="213" fill="#15181c"/>
+  <rect x="40" y="7" width="320" height="7.5" fill="#15181c"/>
+  <rect x="41" y="8.5" width="2" height="2" rx="0.5" fill="#80848e"/>
+  <text x="45" y="12.5" font-family="monospace" font-size="3.6" fill="#a9a9b3">zsh ~/Projects/herdr-folder-picker</text>
+  <rect x="44" y="21" width="60" height="4.5" rx="2" fill="#4e5058"/>
+  <text x="46" y="24.5" font-family="monospace" font-size="3.2" fill="#c8c8d0">~/Projects/herdr-folder-picker</text>
+  <text x="108" y="24.5" font-family="sans-serif" font-size="3.2" fill="#7dd3fc">main</text>
+  <circle cx="355" cy="12" r="2.5" fill="none" stroke="#4e5058" stroke-width="0.6"/>
+
+  <!-- the dialog: 420 x 170, centred -->
+  <rect x="110" y="88" width="140" height="50" rx="4" fill="#2e3238"/>
+  <text x="118" y="101" font-family="sans-serif" font-size="5" fill="#e8e8ee">New space</text>
+  <text x="236" y="101" font-family="sans-serif" font-size="4" fill="#80848e">Esc</text>
+  <text x="118" y="111" font-family="sans-serif" font-size="4" fill="#a9a9b3">Pick the folder this space starts in…</text>
+  <rect x="176" y="121" width="26" height="8" rx="2.5" fill="#3d4147"/>
+  <text x="181" y="126.6" font-family="sans-serif" font-size="4" fill="#e8e8ee">Cancel</text>
+  <rect x="206" y="121" width="39" height="8" rx="2.5" fill="#c8c8d0"/>
+  <text x="210" y="126.6" font-family="sans-serif" font-size="4" fill="#15181c">Choose folder…</text>
+
+  <!-- the system folder picker it opens, drawn faintly behind -->
+  <rect x="60" y="150" width="240" height="8" rx="2" fill="#2b2d31"/>
+  <rect x="60" y="150" width="240" height="60" rx="2" fill="none" stroke="#3d4147" stroke-width="0.4"/>
+  <text x="64" y="156" font-family="sans-serif" font-size="4" fill="#a9a9b3">Open Folder</text>
+  <rect x="60" y="158" width="240" height="52" fill="#2b2d31"/>
+  <rect x="60" y="158" width="52" height="52" fill="#232428"/>
+  <text x="64" y="166" font-family="sans-serif" font-size="3.6" fill="#e8e8ee">Recent</text>
+  <text x="64" y="174" font-family="sans-serif" font-size="3.6" fill="#a9a9b3">Home</text>
+  <text x="64" y="182" font-family="sans-serif" font-size="3.6" fill="#a9a9b3">Documents</text>
+  <text x="64" y="190" font-family="sans-serif" font-size="3.6" fill="#a9a9b3">Downloads</text>
+  <rect x="112" y="158" width="188" height="6" fill="#3d4147"/>
+  <text x="114" y="162.5" font-family="sans-serif" font-size="3.4" fill="#a9a9b3">Name</text>
+  <text x="230" y="162.5" font-family="sans-serif" font-size="3.4" fill="#a9a9b3">Location</text>
+  <text x="114" y="171" font-family="sans-serif" font-size="3.4" fill="#c8c8d0">Projects</text>
+  <text x="230" y="171" font-family="sans-serif" font-size="3.4" fill="#6d6f78">Home</text>
+  <text x="114" y="179" font-family="sans-serif" font-size="3.4" fill="#c8c8d0">Downloads</text>
+  <text x="230" y="179" font-family="sans-serif" font-size="3.4" fill="#6d6f78">Home</text>
+</svg>

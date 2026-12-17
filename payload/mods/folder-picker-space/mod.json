@@ -1,0 +1,19 @@
+{
+  "place": "none",
+  "title": "New space in a folder",
+  "overlay": {
+    "kind": "dialog",
+    "width": 420,
+    "height": 170
+  },
+  "palette": [
+    {
+      "title": "New space in a folder\u2026",
+      "command": "mod.open",
+      "args": {
+        "name": "folder-picker-space"
+      },
+      "words": "folder pick space"
+    }
+  ]
+}

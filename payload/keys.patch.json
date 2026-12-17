@@ -1,0 +1,6 @@
+{
+  "global": {
+    "ctrl-shift-n": "mod.open:folder-picker-space",
+    "ctrl-shift-t": { "command": "tab.new", "args": { "argv": ["claude"] } }
+  }
+}
