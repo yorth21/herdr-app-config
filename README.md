@@ -7,14 +7,14 @@ folder picker for new spaces, and Claude Code as the default agent.
 
 Open Claude Code on that computer and say:
 
-> Install the configuration from https://github.com/<user>/<repo> following its AGENTS.md
+> Install the configuration from https://github.com/yorth21/herdr-app-config following its AGENTS.md
 
 The agent will clone the repo and follow [`AGENTS.md`](AGENTS.md).
 
 ## Install by hand
 
 ```bash
-git clone https://github.com/<user>/<repo>.git && cd <repo>
+git clone https://github.com/yorth21/herdr-app-config.git && cd herdr-app-config
 bash scripts/install.sh            # macOS / Linux
 pwsh -File scripts/install.ps1     # Windows
 ```
